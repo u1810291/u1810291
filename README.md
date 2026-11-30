@@ -13,7 +13,7 @@
   I've built them across AI, fintech and robotics, with an emphasis on security, horizontal scale and reliable delivery.
 </p>
 <p align="center">
-    <a href="https://github.com/otabek-rizakulov-cntxt?tab=achievements"><img src="https://github-trophies.vercel.app/?username=otabek-rizakulov-cntxt&theme=onestar&no-frame=true&column=6&row=2"   alt="otabek-rizakulov-cntxt"/></a>
+    <a href="https://github.com/u1810291?tab=achievements"><img src="https://github-trophies.vercel.app/?username=u1810291&theme=onestar&no-frame=true&column=6&row=2"   alt="u1810291"/></a>
 </p>
 
 <ul align="left">
@@ -117,6 +117,6 @@
 </table>
 
 <p align="center">
- <a href="https://github.com/otabek-rizakulov-cntxt?tab=repositories"><img src="https://github-readme-stats-one-bice.vercel.app/api?username=otabek-rizakulov-cntxt&theme=gotham&show_icons=true&count_private=true&hide_border=true&&include_all_commits=true"  width="49%" alt="GitHub Stats"/></a>
- <a href="https://github.com/otabek-rizakulov-cntxt?tab=stars"><img src="https://github-readme-streak-stats.herokuapp.com?user=otabek-rizakulov-cntxt&theme=gotham&hide_border=true" width="49%" alt="GitHub Streak"/></a>
+ <a href="https://github.com/u1810291?tab=repositories"><img src="https://github-readme-stats-one-bice.vercel.app/api?username=u1810291&theme=gotham&show_icons=true&count_private=true&hide_border=true&&include_all_commits=true"  width="49%" alt="GitHub Stats"/></a>
+ <a href="https://github.com/u1810291?tab=stars"><img src="https://github-readme-streak-stats.herokuapp.com?user=u1810291&theme=gotham&hide_border=true" width="49%" alt="GitHub Streak"/></a>
 </p>
